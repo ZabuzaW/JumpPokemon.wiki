@@ -10,6 +10,11 @@ Launch **FrameLauncher.java**.
 * **k** - Perform a flamethrow
 * **l** - Reset the physic test ball
 
+# Level Editor
+Launch **LevelEditor.java**.
+
+![User Interface of the level editor]( http://i.imgur.com/VyAxInr.jpg)
+
 # Troubleshooting
 If the error message
 > java.lang.IllegalArgumentException: input == null!
